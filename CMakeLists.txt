@@ -5,6 +5,10 @@ include(CheckIncludeFileCXX)
 
 set(SOVERSION 1)
 
+if (WIN32)
+  set(CMAKE_OBJECT_PATH_MAX 1024)
+endif ()
+
 #set(CMAKE_WARN_DEPRECATED YES)
 set(CMAKE_WARN_UNUSED_CLI YES)
 
